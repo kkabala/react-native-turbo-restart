@@ -1,0 +1,84 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+lib/
+dist/
+build/
+
+# iOS
+ios/build/
+*.xcworkspace
+!ios/*.xcworkspace/
+Pods/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+**/.xcode.env.local
+
+# Android
+android/build/
+android/.gradle/
+android/app/build/
+*.apk
+*.aab
+*.dex
+*.class
+local.properties
+*.keystore
+!debug.keystore
+
+# Gradle
+.gradle/
+
+# Example app build
+example/node_modules/
+example/ios/build/
+example/ios/Pods/
+example/android/build/
+example/android/.gradle/
+example/android/app/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+
+# Turborepo
+.turbo/
+
+# Bob builder
+bob/
+
+# Codegen
+codegen/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
